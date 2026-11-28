@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dji6pa7ma87x0"]
+
+[ext_resource type="Texture2D" uid="uid://5t3fx26gdqbc" path="res://Texture/Diamond Axe.png" id="1_k5yh5"]
+[ext_resource type="Script" uid="uid://dphdxgj8k1crt" path="res://GDScript/ItemData.gd" id="1_v61q0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f81ge"]
+atlas = ExtResource("1_k5yh5")
+region = Rect2(0, 0, 32, 32)
+
+[resource]
+script = ExtResource("1_v61q0")
+id = 4
+name = "Axe"
+icon = SubResource("AtlasTexture_f81ge")
+max_stack = 1
+metadata/_custom_type_script = "uid://dphdxgj8k1crt"

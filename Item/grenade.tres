@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bmnax2j3ll1du"]
+
+[ext_resource type="Texture2D" uid="uid://b2pxhf0pvxyak" path="res://Texture/grenadoe.png" id="1_3lrvf"]
+[ext_resource type="Script" uid="uid://dphdxgj8k1crt" path="res://GDScript/ItemData.gd" id="1_pf0db"]
+
+[resource]
+script = ExtResource("1_pf0db")
+id = 3
+name = "Grenade"
+icon = ExtResource("1_3lrvf")
+max_stack = 1
+metadata/_custom_type_script = "uid://dphdxgj8k1crt"
