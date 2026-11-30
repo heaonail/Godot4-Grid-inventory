@@ -9,14 +9,22 @@ $PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer.get_children()
 #在语句的末尾加\反斜杠，代表下一行是当前语句的延续
 #bag_lots数组中一定要是HotBarContainer在先+BagSlotContainer这样的话，HotBar在前，BagSlot在后
 
-@onready var bag_inventory:Inventory=preload("uid://buq6k3osp3bas")
+var bag_inventory:Inventory
 #背包库存资源变量，bag_ui就是读取这个bag_inventory数据中的物品
 #暂时可加载player_inventory.tres
 @onready var slot_item_scene:=preload("uid://dvk7t1ieg0drc")
 #就是显示图片和堆叠数量的slot_item场景，可以实例化，然后显示图片和数量
+var mouse_item:SlotItem=null
+#存储当前跟随鼠标的物品节点，SlotItem类型，记录正被抓取的物品
 
 func _ready() -> void:
-	bag_update()
+	connect_signal()
+	close_bag()#默认背包是关闭的
+
+func connect_signal()->void:
+	for slot_button:SlotButton in bag_slots:
+		slot_button.mouse_button_left_press.connect(mouse_left_slot_button.bind(slot_button))
+#mouse_left_slot_button需要一个当前格子作为参数，用bind绑定当前格子即可
 #背包更新核心函数，把库存数据（bag_inventory:player_inventor.tres）同步到UI格子上去，
 #后续物品增减，切换都需要用到这个函数
 func bag_update()->void:
@@ -60,3 +68,34 @@ func _input(event: InputEvent) -> void:
 	if event is InputEventKey:
 		if event.pressed and event.keycode==KEY_E:
 			visible=!visible
+#设置背包库存函数，用于外部库存数据传入
+func set_player_inventory(player_inventory:Inventory)->void:
+	#把外部库存数据传给player，并赋值给当前bag_ui的库存变量
+	bag_inventory=player_inventory
+	#如果库存不为空，就调用更新函数，同步bag_ui显示，避免打开ui是空白
+	if bag_inventory:
+		bag_update()
+
+func open_bag(player_inventory:Inventory)->void:
+	set_player_inventory(player_inventory)
+	show()
+
+func close_bag()->void:
+	hide()#隐藏当前节点，也就是关闭背包
+
+#鼠标左键点击格子的处理函数，判断是抓取物品还是放入物品
+func mouse_left_slot_button(slot_button:SlotButton):
+	#这个slot_button参数是对应的点击的哪一个格子，那个格子要作为参数传进来。
+	#在connect()函数中，需要绑定一个参数给连接的函数
+	#情况1，点击的slot_button是空的，且鼠标上有物品，那就是要把物品放进去
+	if slot_button.is_empty() and mouse_item:
+		pass
+	#情况2，点击的格子有物品，且鼠标上没物品，那就是要把物品抓起来
+	elif !slot_button.is_empty() and !mouse_item:
+		take_item_from_slot(slot_button)
+
+
+#从格子中抓取物品的函数，调用slot_button的take_item,控制物品跟随鼠标
+func take_item_from_slot(slot_button:SlotButton):
+	#调用当前格子的take_item函数，取出物品，赋值给mouse_item,使其跟随鼠标
+	slot_button.take_item()

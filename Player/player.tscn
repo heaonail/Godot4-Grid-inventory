@@ -1,11 +1,16 @@
 [gd_scene format=3 uid="uid://c8a14m3q2y003"]
 
+[ext_resource type="Script" uid="uid://cnsfluxebiyhm" path="res://Player/player.gd" id="1_4ntmi"]
 [ext_resource type="Texture2D" uid="uid://di14uffpwd5v0" path="res://icon.svg" id="1_l8h54"]
+[ext_resource type="Resource" uid="uid://buq6k3osp3bas" path="res://Player/player_inventory.tres" id="2_btcbx"]
+[ext_resource type="PackedScene" uid="uid://j77q2cpiep0n" path="res://UI/bag_ui.tscn" id="4_gwnis"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4ntmi"]
 size = Vector2(128, 129)
 
 [node name="Player" type="CharacterBody2D" unique_id=1248674055]
+script = ExtResource("1_4ntmi")
+player_inventory = ExtResource("2_btcbx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1312491786]
 texture = ExtResource("1_l8h54")
@@ -13,3 +18,7 @@ texture = ExtResource("1_l8h54")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1952803467]
 position = Vector2(-1, 0.5)
 shape = SubResource("RectangleShape2D_4ntmi")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1470892563]
+
+[node name="bag_ui" parent="CanvasLayer" unique_id=1991084624 instance=ExtResource("4_gwnis")]

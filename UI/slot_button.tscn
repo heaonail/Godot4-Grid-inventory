@@ -6,6 +6,7 @@
 custom_minimum_size = Vector2(64, 64)
 offset_right = 8.0
 offset_bottom = 8.0
+mouse_filter = 2
 script = ExtResource("1_77jdt")
 
 [node name="SlotBackGround" type="ColorRect" parent="." unique_id=143734050]
@@ -37,3 +38,5 @@ offset_right = 24.0
 offset_bottom = 24.0
 grow_horizontal = 2
 grow_vertical = 2
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]
