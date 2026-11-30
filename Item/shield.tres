@@ -3,14 +3,14 @@
 [ext_resource type="Texture2D" uid="uid://topcrmm7mqq6" path="res://Texture/materials2.png" id="1_7hwx1"]
 [ext_resource type="Script" uid="uid://dphdxgj8k1crt" path="res://GDScript/ItemData.gd" id="2_0v6aa"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_ug031"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_7hwx1"]
 atlas = ExtResource("1_7hwx1")
-region = Rect2(97, 49, 14, 14)
+region = Rect2(112, 48, 16, 16)
 
 [resource]
 script = ExtResource("2_0v6aa")
 id = 6
 name = "Shield"
-icon = SubResource("AtlasTexture_ug031")
+texture = SubResource("AtlasTexture_7hwx1")
 max_stack = 1
 metadata/_custom_type_script = "uid://dphdxgj8k1crt"

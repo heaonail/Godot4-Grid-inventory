@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://j77q2cpiep0n"]
+
+[ext_resource type="Script" uid="uid://cwchoa1p6vchd" path="res://UI/bag_ui.gd" id="1_3iirb"]
+[ext_resource type="PackedScene" uid="uid://c8dg88lrwp1vv" path="res://UI/slot_button.tscn" id="1_dyxyk"]
+
+[node name="bag_ui" type="Control" unique_id=1991084624]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3iirb")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=788093073]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -229.0
+offset_top = -139.0
+offset_right = 229.0
+offset_bottom = 139.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer" unique_id=2064883126]
+layout_mode = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer" unique_id=198099226]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="BagSlotContainer" type="GridContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=526164220]
+layout_mode = 2
+columns = 9
+
+[node name="SlotButton" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=742027670 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton2" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1770389477 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton3" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=972551073 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton4" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1644911444 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton5" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=806783883 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton6" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1531246971 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton7" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1247477373 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton8" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=2123563871 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton9" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=637152929 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton10" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=983928135 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton11" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1572078541 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton12" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1244950544 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton13" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1560288708 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton14" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=967893431 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton15" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1840774838 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton16" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=406998022 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton17" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1646868829 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton18" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=479325259 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton19" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=28807473 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton20" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=338772322 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton21" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=229977264 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton22" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1113080047 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton23" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=331535935 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton24" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1150318692 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton25" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=1393614825 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton26" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=301419951 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton27" parent="PanelContainer/MarginContainer/VBoxContainer/BagSlotContainer" unique_id=18404433 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="HotBarContainer" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer" unique_id=703092143]
+layout_mode = 2
+
+[node name="SlotButton" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=86735865 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton2" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=998065430 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton3" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=1670623576 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton4" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=47722863 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton5" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=1125657739 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton6" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=1192656505 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton7" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=342259768 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton8" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=133732677 instance=ExtResource("1_dyxyk")]
+layout_mode = 2
+
+[node name="SlotButton9" parent="PanelContainer/MarginContainer/VBoxContainer/HotBarContainer" unique_id=1893292784 instance=ExtResource("1_dyxyk")]
+layout_mode = 2

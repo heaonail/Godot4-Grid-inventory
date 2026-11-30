@@ -5,6 +5,6 @@ class_name ItemData
 
 @export var id:int=0#物品唯一编号
 @export var name:String#物品名字
-@export var icon:Texture#物品图标
+@export var texture:Texture#物品图标
 @export var max_stack:int=64#最大堆叠数量
 @export var description:String#物品描述，不一定用得上

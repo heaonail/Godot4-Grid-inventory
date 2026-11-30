@@ -3,14 +3,14 @@
 [ext_resource type="Texture2D" uid="uid://dxssdjhfxnru4" path="res://Texture/Fruits.png" id="1_3adec"]
 [ext_resource type="Script" uid="uid://dphdxgj8k1crt" path="res://GDScript/ItemData.gd" id="2_6sowo"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_2mvfd"]
+[sub_resource type="AtlasTexture" id="AtlasTexture_3adec"]
 atlas = ExtResource("1_3adec")
-region = Rect2(72, 168, 40, 40)
+region = Rect2(72, 168, 32, 48)
 
 [resource]
 script = ExtResource("2_6sowo")
 id = 5
 name = "Banana"
-icon = SubResource("AtlasTexture_2mvfd")
+texture = SubResource("AtlasTexture_3adec")
 max_stack = 2
 metadata/_custom_type_script = "uid://dphdxgj8k1crt"

@@ -7,5 +7,5 @@
 script = ExtResource("1_0et0u")
 id = 1
 name = "Apple"
-icon = ExtResource("1_v8o5f")
+texture = ExtResource("1_v8o5f")
 metadata/_custom_type_script = "uid://dphdxgj8k1crt"

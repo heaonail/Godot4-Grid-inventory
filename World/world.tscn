@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://qsagfqdklbna"]
+
+[ext_resource type="PackedScene" uid="uid://c8a14m3q2y003" path="res://Player/player.tscn" id="1_8a836"]
+[ext_resource type="PackedScene" uid="uid://j77q2cpiep0n" path="res://UI/bag_ui.tscn" id="2_j8job"]
+
+[node name="world" type="Node2D" unique_id=875218580]
+
+[node name="Player" parent="." unique_id=1248674055 instance=ExtResource("1_8a836")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1333517258]
+
+[node name="bag_ui" parent="CanvasLayer" unique_id=1991084624 instance=ExtResource("2_j8job")]

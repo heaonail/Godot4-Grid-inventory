@@ -7,6 +7,6 @@
 script = ExtResource("1_pf0db")
 id = 3
 name = "Grenade"
-icon = ExtResource("1_3lrvf")
+texture = ExtResource("1_3lrvf")
 max_stack = 1
 metadata/_custom_type_script = "uid://dphdxgj8k1crt"

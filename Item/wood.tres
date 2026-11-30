@@ -7,6 +7,6 @@
 script = ExtResource("1_xprd7")
 id = 2
 name = "Wood"
-icon = ExtResource("1_uiup3")
+texture = ExtResource("1_uiup3")
 max_stack = 16
 metadata/_custom_type_script = "uid://dphdxgj8k1crt"
