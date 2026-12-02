@@ -18,7 +18,7 @@ var mouse_item:SlotItem=null
 #存储当前跟随鼠标的物品节点，SlotItem类型，记录正被抓取的物品
 
 func _ready() -> void:
-	connect_signal()
+	connect_signal()#调用信号连接函数，连接所有格子点击信号
 	close_bag()#默认背包是关闭的
 
 func connect_signal()->void:
@@ -93,9 +93,10 @@ func mouse_left_slot_button(slot_button:SlotButton):
 	#情况2，点击的格子有物品，且鼠标上没物品，那就是要把物品抓起来
 	elif !slot_button.is_empty() and !mouse_item:
 		take_item_from_slot(slot_button)
-
-
+		
 #从格子中抓取物品的函数，调用slot_button的take_item,控制物品跟随鼠标
 func take_item_from_slot(slot_button:SlotButton):
 	#调用当前格子的take_item函数，取出物品，赋值给mouse_item,使其跟随鼠标
-	slot_button.take_item()
+	mouse_item=slot_button.take_item()
+	#把抓取到的物品节点，添加为当前bag_ui的子节点，让物品显示在背包上层，不被遮挡
+	add_child(mouse_item)

@@ -32,7 +32,7 @@ func _on_gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
 		if event.button_index==MOUSE_BUTTON_LEFT and event.pressed:
 			mouse_button_left_press.emit()
-		if event.button_index==MOUSE_BUTTON_RIGHT and event.pressed:
+		elif event.button_index==MOUSE_BUTTON_RIGHT and event.pressed:
 			mouse_button_right_press.emit()
 
 #抓取物品函数，核心函数，被bag_ui调用，取出当前格子的物品
