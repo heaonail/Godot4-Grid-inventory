@@ -7,6 +7,13 @@ signal mouse_button_right_press
 @onready var slot_back_ground: ColorRect = $SlotBackGround
 @onready var center_container: CenterContainer = $SlotBackGround/CenterContainer
 
+#存储当前格子关联的inventory，和bag_ui传入的inventory一样
+#不同player有不同的inventory，取出和放入的时候可以区分开来，不会彼此干扰
+var slot_inventory:Inventory
+
+#当前格子对应的inventory索引，比如第0个，第1个……和inventory中slots一一对应
+var slot_index:int
+
 #存储当前格子里的物品显示节点（就是显示SlotItem类型，对应的slot_item节点）
 var slot_button_slot_item:SlotItem
 
@@ -26,6 +33,13 @@ func insert_(si:SlotItem)->void:
 	slot_back_ground.color=Color(0.7,0.7,0.7,0.8)
 	#把物品显示节点（图标+数量）添加到center_container
 	center_container.add_child(slot_button_slot_item)
+	
+	#容错判断，如果当前物品没有对应的格子数据也就是slot_(为null),直接返回，避免报错
+	#防止出现“物品显示节点存在，但没有库存数据的情况”，导致调用insert_slot报错
+	if !slot_button_slot_item.slot_:
+		return
+	#调用inventory.insert_slot(),同步插入物品到inventory
+	slot_inventory.insert_slot(slot_index,slot_button_slot_item.slot_)
 
 
 func _on_gui_input(event: InputEvent) -> void:
@@ -39,6 +53,12 @@ func _on_gui_input(event: InputEvent) -> void:
 func take_item()->SlotItem:
 	#把当前格子里的物品显示节点SlotItem赋值给临时变量take_item,记录抓取的物品
 	var take_item_=slot_button_slot_item
+	#告诉inventory物品被拿走了，需要清空对应格子的内容
+	slot_inventory.remove_slot(slot_button_slot_item.slot_)
+	#remove_slot()逻辑，如果需要移除，那么就说明当前格子的内容不为null，也就是
+	#slot_button_slot_item：ItemSlot不为null，它不为null，也就是它必然有一个
+	#存储当前物品的对应的格子数据，也就是它必然有一个放ItemSlot数据的格子，即.slot_
+	
 	#既然已经被抓取了，那么就要清空该slot的slotitem，使物品消失跟随鼠标
 	center_container.remove_child(slot_button_slot_item)
 	#slot_button_slot_item中的slotitem已经没有了，要清空其内容,重置状态
