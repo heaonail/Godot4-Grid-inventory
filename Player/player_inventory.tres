@@ -24,7 +24,7 @@ metadata/_custom_type_script = "uid://otbgvgcftvqi"
 [sub_resource type="Resource" id="Resource_0jfqh"]
 script = ExtResource("2_xh7dk")
 item = ExtResource("5_fqemr")
-count = 64
+count = 30
 metadata/_custom_type_script = "uid://otbgvgcftvqi"
 
 [sub_resource type="Resource" id="Resource_icaye"]

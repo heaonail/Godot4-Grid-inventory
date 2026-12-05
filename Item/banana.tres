@@ -12,5 +12,5 @@ script = ExtResource("2_6sowo")
 id = 5
 name = "Banana"
 texture = SubResource("AtlasTexture_3adec")
-max_stack = 2
+max_stack = 32
 metadata/_custom_type_script = "uid://dphdxgj8k1crt"
